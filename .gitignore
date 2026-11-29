@@ -1,0 +1,8 @@
+BRIEF.md
+CHANGELOG.md
+CONTENT.md
+public_cv/
+*Master*
+.DS_Store
+.claude/
+*.pdf
